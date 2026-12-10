@@ -1,7 +1,6 @@
 # After-Hours-Save-Editor
 
-<div align="center">
-  <img src="ui/art/after-hours-wordmark.svg" alt="After Hours Save Lab" width="372">
+
 
   <h1>After Hours Save Lab</h1>
   <p><strong>A local Windows editor for GTA VI PC-port saves.</strong></p>
