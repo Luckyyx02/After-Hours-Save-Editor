@@ -24,7 +24,14 @@ After Hours Save Lab opens compatible PC-port save files, folders, or ZIPs in a 
 - Compare two saves with a read-only progress and parsed-stat comparison.
 - Save the PC-port ZIP to a location you choose with the Windows Save As dialog.
 
-The PC-port workflow has been confirmed on the maintainer’s setup. Other PC-port builds may differ. Some save fields remain unknown, read-only, or unverified.
+The maintainer verified supported gameplay edits and the local open/edit/export workflow on a PC-port save. Some save fields remain unknown or read-only, and other PC-port builds may differ.
+
+## What this fork adds
+
+- A Windows desktop workflow focused on local PC-port saves, with a separate ZIP export that leaves the source save untouched.
+- A read-only comparison for progress and parsed stat fields, so two saves can be inspected side by side.
+- PC-port-focused categories and help, including guidance for choosing the `saves` subfolder when a parent folder is rejected.
+- After Hours branding and a release package built for this desktop version.
 
 ## Quick start
 
@@ -32,6 +39,7 @@ The PC-port workflow has been confirmed on the maintainer’s setup. Other PC-po
 2. Launch `AfterHoursSaveLab.exe` and choose **Open save**.
 3. Select a save file, ZIP, or the game’s `7952987A` save folder. Choose a slot if there is more than one.
    If `platform_bad_zip` appears for that folder, choose its `saves` subfolder instead.
+   If the app says the save is encrypted and needs a key, expand **The key file for PC-port saves** and click **Download the key file**. It will show **Key file ready** when set up; you only need to do this once on that computer.
 4. Make your changes and click **Save edits**.
 5. Click **Download PC-port ZIP** in the saved-edits bar, then choose where to save it.
 
@@ -43,10 +51,13 @@ If Windows shows `Failed to resolve Python.Runtime.Loader.Initialize`, close the
 
 ### Windows desktop ZIP checksum
 
-`After-Hours-Save-Lab.zip`  
-SHA-256: `41D22EF43531ECB5AEFB0B462CD67FE60254A6E58D2EC8CFE1147CEEDFEB3859`
+`After-Hours-Save-Lab-release.zip`  
+SHA-256: `5B9BD91293A19B1B24CA4F5FA105F0D170C8D74F2602395E0D447C08BAC1A1F5`
 
-Verify it in PowerShell with `Get-FileHash .\After-Hours-Save-Lab.zip -Algorithm SHA256`.
+`AfterHoursSaveLab.exe` (inside the extracted app folder)  
+SHA-256: `C2E9E9DD0B0567C736DCDBFEC8E41E55825023DB5604C50862801283E5BF8C39`
+
+Verify the ZIP or extracted EXE in PowerShell with `Get-FileHash <path> -Algorithm SHA256`.
 
 ## Editor categories
 
@@ -103,3 +114,7 @@ Distributed under GNU GPL v3 with the additional terms in [NOTICE](NOTICE). Keep
 Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
 
 [Support the original project](https://savegarage.dev/support)
+
+
+
+
