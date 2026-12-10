@@ -45,7 +45,7 @@ If Windows shows `Failed to resolve Python.Runtime.Loader.Initialize`, close the
 ### Windows desktop ZIP checksum
 
 `After-Hours-Save-Lab.zip`  
-SHA-256: `4EAF6D02112EBE4B7E81ECD1269EEFC3C748FF5DB402BD74CCC6E179C538CC04`
+SHA-256: `41D22EF43531ECB5AEFB0B462CD67FE60254A6E58D2EC8CFE1147CEEDFEB3859`
 
 Verify it in PowerShell with `Get-FileHash .\After-Hours-Save-Lab.zip -Algorithm SHA256`.
 
@@ -57,8 +57,8 @@ Verify it in PowerShell with `Get-FileHash .\After-Hours-Save-Lab.zip -Algorithm
 | Money | Supported cash, bank, savings, and other balances. |
 | Guns and ammo | Supported weapons, ammunition, parts, finishes, and variants. |
 | Consumables | Supported carried items and quantities. |
-| Wardrobe and gear | Supported clothes, outfits, hair, tattoos, and gear. |
-| Garage | Supported vehicles, customisation, plates, and garage slots. |
+| Wardrobe and gear | Supported clothes, outfits, hair, tattoos, and gear, with 3D previews for supported models. |
+| Garage | Supported vehicles, customisation, plates, and garage slots, with 3D vehicle previews and a Mod shop for supported models. |
 | Stats | Named gameplay stats the editor recognises. |
 | Completion | Supported checklist progress, discoveries, activities, and collectibles. |
 | World | Supported character and world values, such as abilities, relationship, time, and map data. |
@@ -69,6 +69,10 @@ Verify it in PowerShell with `Get-FileHash .\After-Hours-Save-Lab.zip -Algorithm
 | Fix a problem | Listed repairs for supported save issues. |
 
 Changes take effect in the exported save after you click **Save edits**. The in-app Help page has more detail and usage notes for each area.
+
+### 3D viewers
+
+Wardrobe and Garage include 3D previews for some clothing, outfit, and vehicle models. Model coverage varies by item. The viewer needs WebGL and an internet connection to load models from Save Garage’s hosted library.
 
 ## Compare saves
 
